@@ -1,11 +1,14 @@
 import type { MenuCategory, MenuItem } from '../types/menu';
 
+const baseUrl = import.meta.env.BASE_URL;
+
 export const CAFE_CONFIG = {
   name: 'Trend Cafe',
   tagline: 'Freshly prepared to order • Taxes excluded',
   footerNote:
     'Cold Drinks & Water Bottle available at the counter. Exotic veggies, fruits & ice cream subject to availability.',
 };
+
 
 export const CATEGORIES: MenuCategory[] = [
   {
@@ -99,7 +102,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isRecommended: true,
-    imageUrl: '/images/menu/indian-breakfast.webp',
+    imageUrl: `${baseUrl}/images/menu/indian-breakfast.webp`,
   },
   {
     id: 2,
@@ -120,7 +123,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 300,
     dietary: 'egg',
     isAvailable: true,
-    imageUrl: '/images/menu/american-breakfast.webp',
+    imageUrl: `${baseUrl}/images/menu/american-breakfast.webp`,
   },
   {
     id: 3,
@@ -141,7 +144,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 300,
     dietary: 'non-veg',
     isAvailable: true,
-    imageUrl: '/images/menu/english-breakfast.webp',
+    imageUrl: `${baseUrl}/images/menu/english-breakfast.webp`,
   },
   {
     id: 4,
@@ -167,7 +170,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/choco-chip-pancakes.webp',
+    imageUrl: `${baseUrl}/images/menu/choco-chip-pancakes.webp`,
   },
   {
     id: 7,
@@ -205,7 +208,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/masala-dosa.webp',
+    imageUrl: `${baseUrl}/images/menu/masala-dosa.webp`,
   },
   {
     id: 11,
@@ -215,6 +218,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 200,
     dietary: 'veg',
     isAvailable: true,
+    imageUrl: `${baseUrl}/images/menu/masala-paneer-dosa.webp`,
   },
   {
     id: 12,
@@ -261,7 +265,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isRecommended: true,
-    imageUrl: '/images/menu/south-indian-platter.webp',
+    imageUrl: `${baseUrl}/images/menu/south-indian-platter.webp`,
   },
 
   // --- BURGERS, WRAPS & HOT DOGS ---
@@ -310,7 +314,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isRecommended: true,
-    imageUrl: '/images/menu/paneer-grilled-burger.webp',
+    imageUrl: `${baseUrl}/images/menu/paneer-grilled-burger.webp`,
   },
   {
     id: 22,
@@ -321,7 +325,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'non-veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/chicken-crispy-burger.webp',
+    imageUrl: `${baseUrl}/images/menu/chicken-crispy-burger.webp`,
   },
   {
     id: 23,
@@ -331,6 +335,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 189,
     dietary: 'non-veg',
     isAvailable: true,
+    imageUrl: `${baseUrl}/images/menu/chicken-tandoori-burger.webp`,
   },
   {
     id: 24,
@@ -424,7 +429,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/grilled-cheese-sandwich.webp',
+    imageUrl: `${baseUrl}/images/menu/grilled-cheese-sandwich.webp`,
   },
   {
     id: 34,
@@ -434,6 +439,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 180,
     dietary: 'veg',
     isAvailable: true,
+    imageUrl: `${baseUrl}/images/menu/corn-cheese-sandwich.webp`,
   },
   {
     id: 35,
@@ -523,7 +529,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/farmhouse-pizza.webp',
+    imageUrl: `${baseUrl}/images/menu/farmhouse-pizza.webp`,
   },
   {
     id: 45,
@@ -549,7 +555,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isRecommended: true,
-    imageUrl: '/images/menu/tandoori-paneer-pizza.webp',
+    imageUrl: `${baseUrl}/images/menu/tandoori-paneer-pizza.webp`,
   },
   {
     id: 48,
@@ -591,7 +597,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'non-veg',
     isAvailable: true,
     isRecommended: true,
-    imageUrl: '/images/menu/chicken-dominator-pizza.webp',
+    imageUrl: `${baseUrl}/images/menu/chicken-dominator-pizza.webp`,
   },
 
   // --- PASTA ---
@@ -618,7 +624,7 @@ export const MENU_ITEMS: MenuItem[] = [
     ],
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/penne-alfredo.webp',
+    imageUrl: `${baseUrl}/images/menu/penne-alfredo.webp`,
   },
   {
     id: 55,
@@ -631,6 +637,7 @@ export const MENU_ITEMS: MenuItem[] = [
       { label: 'Non-Veg', price: 210, dietary: 'non-veg' },
     ],
     isAvailable: true,
+    imageUrl: `${baseUrl}/images/menu/penne-arrabiata.webp`,
   },
   {
     id: 56,
@@ -651,7 +658,7 @@ export const MENU_ITEMS: MenuItem[] = [
 
   // --- SNACKS & FRIES ---
   { id: 58, categoryId: 'snacks', name: 'Classic Fries', price: 100, dietary: 'veg', isAvailable: true },
-  { id: 59, categoryId: 'snacks', name: 'Peri Peri Fries', price: 130, dietary: 'veg', isAvailable: true, isMostOrdered: true, imageUrl: '/images/menu/peri-peri-fries.webp' },
+  { id: 59, categoryId: 'snacks', name: 'Peri Peri Fries', price: 130, dietary: 'veg', isAvailable: true, isMostOrdered: true, imageUrl: `${baseUrl}/images/menu/peri-peri-fries.webp` },
   { id: 60, categoryId: 'snacks', name: 'Cheesy Fries', price: 140, dietary: 'veg', isAvailable: true },
   { id: 61, categoryId: 'snacks', name: 'Masala Fries', price: 140, dietary: 'veg', isAvailable: true },
   { id: 62, categoryId: 'snacks', name: 'Loaded Fries', price: 160, dietary: 'veg', isAvailable: true },
@@ -659,7 +666,7 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 64, categoryId: 'snacks', name: 'Loaded Nachos', price: 170, dietary: 'veg', isAvailable: true },
   { id: 65, categoryId: 'snacks', name: 'Veg Fingers', price: 170, dietary: 'veg', isAvailable: true },
   { id: 66, categoryId: 'snacks', name: 'Potato Cheese Balls', price: 180, dietary: 'veg', isAvailable: true },
-  { id: 67, categoryId: 'snacks', name: 'Honey Chilli Potato', price: 190, dietary: 'veg', isAvailable: true, isRecommended: true, imageUrl: '/images/menu/honey-chilli-potato.webp' },
+  { id: 67, categoryId: 'snacks', name: 'Honey Chilli Potato', price: 190, dietary: 'veg', isAvailable: true, isRecommended: true, imageUrl: `${baseUrl}/images/menu/honey-chilli-potato.webp` },
   { id: 68, categoryId: 'snacks', name: 'Crispy Corn', price: 220, dietary: 'veg', isAvailable: true },
   { id: 69, categoryId: 'snacks', name: 'Chicken Popcorn', price: 150, dietary: 'non-veg', isAvailable: true },
   { id: 70, categoryId: 'snacks', name: 'Chicken Nuggets', price: 180, dietary: 'non-veg', isAvailable: true },
@@ -677,7 +684,7 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 78, categoryId: 'bowls', name: 'Pav Bhaji', price: 150, dietary: 'veg', isAvailable: true },
   { id: 79, categoryId: 'bowls', name: 'Rajma - Chawal Bowl', price: 150, dietary: 'veg', isAvailable: true },
   { id: 80, categoryId: 'bowls', name: 'Kadhi - Chawal Bowl', price: 150, dietary: 'veg', isAvailable: true },
-  { id: 81, categoryId: 'bowls', name: 'Paneer Butter Masala - Chawal Bowl', price: 170, dietary: 'veg', isAvailable: true, isRecommended: true, imageUrl: '/images/menu/paneer-chawal-bowl.webp' },
+  { id: 81, categoryId: 'bowls', name: 'Paneer Butter Masala - Chawal Bowl', price: 170, dietary: 'veg', isAvailable: true, isRecommended: true, imageUrl: `${baseUrl}/images/menu/paneer-chawal-bowl.webp` },
   {
     id: 82,
     categoryId: 'bowls',
@@ -740,7 +747,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: 'veg',
     isAvailable: true,
     isMostOrdered: true,
-    imageUrl: '/images/menu/brownie-ice-cream.webp',
+    imageUrl: `${baseUrl}/images/menu/brownie-ice-cream.webp`,
   },
   {
     id: 98,
