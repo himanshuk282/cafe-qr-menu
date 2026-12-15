@@ -1,4 +1,4 @@
-import { Flame, Moon, QrCode, Search, Sparkles, Sun, UtensilsCrossed, X } from 'lucide-react';
+import { Flame, Moon, Search, Sparkles, Sun, UtensilsCrossed, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { DietaryBadge } from './components/DietaryBadge';
 import { FeaturedCarousel } from './components/FeaturedCarousel';
@@ -9,7 +9,7 @@ import type { MenuItem } from './types/menu';
 export default function App() {
   const params = new URLSearchParams(window.location.search);
   const tableNumber = params.get('table');
-  const [showQrAdmin, setShowQrAdmin] = useState(params.get('view') === 'qr');
+  const [showQrAdmin, setShowQrAdmin] = useState(params.get('admin') === 'qr');
 
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     const saved = localStorage.getItem('cafe-theme');
@@ -89,13 +89,6 @@ export default function App() {
                 className="rounded-full border border-stone-200 bg-white p-2 text-stone-600 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-amber-400 dark:hover:bg-stone-800"
               >
                 {darkMode ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-              </button>
-              <button
-                onClick={() => setShowQrAdmin(true)}
-                title="Generate Table QR Codes"
-                className="rounded-full border border-stone-200 bg-white p-2 text-stone-600 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
-              >
-                <QrCode className="h-4 w-4" />
               </button>
             </div>
           </div>
