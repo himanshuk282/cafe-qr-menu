@@ -83,7 +83,18 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 1,
     categoryId: 'breakfast',
     name: 'Indian Breakfast Platter',
-    description: 'Choice of Parantha + Choice of Beverage + Curd + Pickle',
+    description: 'Hot stuffed parathas served with creamy curd, tangy pickle & your morning brew.',
+    choiceGroups: [
+      {
+        title: 'Choice of Paratha (Pick 1)',
+        options: ['2 Aloo Paratha', '2 Gobi Paratha', '2 Paneer Paratha'],
+      },
+      {
+        title: 'Choice of Beverage (Pick 1)',
+        options: ['Fresh Juice', 'Hot Coffee', 'Kulhad Tea'],
+      },
+    ],
+    includedSides: 'Accompanied by fresh curd and house pickle',
     price: 240,
     dietary: 'veg',
     isAvailable: true,
@@ -94,7 +105,18 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 2,
     categoryId: 'breakfast',
     name: 'American Breakfast Platter',
-    description: 'Choice of Pancakes/French Toast + Syrup + Cereal + Choice of Beverage + Egg',
+    description: 'Fluffy golden stack, farm-fresh eggs, crunchy cereal & your choice of beverage.',
+    choiceGroups: [
+      {
+        title: 'Mains (Pick 1)',
+        options: ['Classic Pancakes', 'Golden French Toast'],
+      },
+      {
+        title: 'Choice of Beverage (Pick 1)',
+        options: ['Fresh Juice', 'Hot Coffee', 'Kulhad Tea'],
+      },
+    ],
+    includedSides: 'Served with maple syrup, cereal bowl & eggs to order',
     price: 300,
     dietary: 'egg',
     isAvailable: true,
@@ -104,7 +126,18 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 3,
     categoryId: 'breakfast',
     name: 'English Breakfast Platter',
-    description: 'Choice of Meat (Salami/Sausage) + Mushroom + Tomatoes + Toast + Egg + Beverage',
+    description: 'Hearty full-plate fry-up with savory meats, sautéed mushrooms, eggs & toast.',
+    choiceGroups: [
+      {
+        title: 'Choice of Meat (Pick 1)',
+        options: ['Chicken Salami', 'Chicken Sausage'],
+      },
+      {
+        title: 'Choice of Beverage (Pick 1)',
+        options: ['Fresh Juice', 'Hot Coffee', 'Kulhad Tea'],
+      },
+    ],
+    includedSides: 'Served with sautéed mushrooms, grilled tomatoes, buttered toast & eggs',
     price: 300,
     dietary: 'non-veg',
     isAvailable: true,
