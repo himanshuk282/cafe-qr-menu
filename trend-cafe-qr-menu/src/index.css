@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
-/* Hide scrollbar for horizontal category pills */
+@custom-variant dark (&:where(.dark, .dark *));
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
