@@ -39,6 +39,7 @@ export default function App() {
       MENU_ITEMS.filter(
         (item) =>
           (item.isMostOrdered || item.isRecommended) &&
+          Boolean(item.imageUrl) &&
           (!vegOnly || item.dietary === 'veg')
       ),
     [vegOnly]
@@ -272,8 +273,7 @@ export default function App() {
                       {/* Optional Thumbnail */}
                       {item.imageUrl && (
                         <img
-                          // src={item.imageUrl}
-                          src={'images/menu/indian-breakfast.webp'} // test image for UX
+                          src={item.imageUrl}
                           alt={item.name}
                           loading="lazy"
                           onError={(e) => {
